@@ -2,11 +2,11 @@
 	"version": 1,
 	"attached_datasets": [
 		{
-			"id": "247e4fd3-36cd-4f58-8b8e-513f560f84af",
+			"id": "3d03d8bf-d624-46d7-8056-cf313a721d16",
 			"mount": "h5"
 		},
 		{
-			"id": "a206e35e-8a4d-4186-93ec-0155987bb545",
+			"id": "4d691815-6d33-4cd8-bb97-daef05c982fe",
 			"mount": "metadata"
 		}
 	]

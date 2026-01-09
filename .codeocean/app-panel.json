@@ -1,10 +1,22 @@
 {
 	"version": 1,
-	"namedParameters": true,
+	"named_parameters": true,
 	"general": {
 		"title": "SCWorkflow - Single Cell RNA-seq Analysis",
 		"instructions": "Complete pipeline for scRNA-seq data: Process raw H5 files, filter low quality cells, combine/normalize samples, and perform clustering analysis. Metadata files are auto-discovered from attached data assets."
 	},
+	"datasets": [
+		{
+			"id": "3d03d8bf-d624-46d7-8056-cf313a721d16",
+			"name": "H5 Files",
+			"description": "Bring your own H5 files"
+		},
+		{
+			"id": "4d691815-6d33-4cd8-bb97-daef05c982fe",
+			"name": "Metadata file",
+			"description": "Add your own metadata. Must be in CSV or TXT format"
+		}
+	],
 	"categories": [
 		{
 			"id": "process_raw",
@@ -67,10 +79,7 @@
 			"type": "list",
 			"value_type": "boolean",
 			"default_value": "True",
-			"extra_data": [
-				"True",
-				"False"
-			]
+			"extra_data": []
 		},
 		{
 			"id": "2iDl5Q6H987vtoOE",
@@ -90,10 +99,7 @@
 			"type": "list",
 			"value_type": "boolean",
 			"default_value": "False",
-			"extra_data": [
-				"True",
-				"False"
-			]
+			"extra_data": []
 		},
 		{
 			"id": "a8ZNboUJD4ZXIqOw",
@@ -104,10 +110,7 @@
 			"type": "list",
 			"value_type": "boolean",
 			"default_value": "False",
-			"extra_data": [
-				"True",
-				"False"
-			]
+			"extra_data": []
 		},
 		{
 			"id": "8Zyg9RNc8nruyrgI",
@@ -118,10 +121,7 @@
 			"type": "list",
 			"value_type": "boolean",
 			"default_value": "True",
-			"extra_data": [
-				"True",
-				"False"
-			]
+			"extra_data": []
 		},
 		{
 			"id": "0I2maEYozLkHHFPn",
@@ -142,10 +142,7 @@
 			"type": "list",
 			"value_type": "boolean",
 			"default_value": "False",
-			"extra_data": [
-				"True",
-				"False"
-			]
+			"extra_data": []
 		},
 		{
 			"id": "qHR8FCFkYdLY46eU",
@@ -292,10 +289,7 @@
 			"type": "list",
 			"value_type": "boolean",
 			"default_value": "True",
-			"extra_data": [
-				"True",
-				"False"
-			]
+			"extra_data": []
 		},
 		{
 			"id": "VponzjvdQntciYuG",
@@ -365,10 +359,7 @@
 			"type": "list",
 			"value_type": "boolean",
 			"default_value": "True",
-			"extra_data": [
-				"True",
-				"False"
-			]
+			"extra_data": []
 		},
 		{
 			"id": "7AlwnJOmEtxiXDGE",
@@ -379,10 +370,7 @@
 			"type": "list",
 			"value_type": "boolean",
 			"default_value": "True",
-			"extra_data": [
-				"True",
-				"False"
-			]
+			"extra_data": []
 		},
 		{
 			"id": "b6GlLQYtNP5ag8jd",
@@ -463,10 +451,7 @@
 			"type": "list",
 			"value_type": "boolean",
 			"default_value": "False",
-			"extra_data": [
-				"True",
-				"False"
-			]
+			"extra_data": []
 		},
 		{
 			"id": "bs0NQz2s7oO9cUEz",

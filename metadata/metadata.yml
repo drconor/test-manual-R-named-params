@@ -1,2 +1,8 @@
 metadata_version: 1
-name: Copy of NCI - R markdown MVP SCRNA-seq
+name: SCWorkflow Pre-processing & QC (w/ App panel)
+description: |-
+  SCWorkflow is a comprehensive, reproducible pipeline for single-cell RNA-seq data analysis using the Seurat framework. This capsule implements quality control, filtering, normalization, dimensionality reduction, and clustering for 10x Genomics scRNA-seq data.
+
+  This capsule features an app panel that enables users to execute the code without any code changes.
+authors:
+- name: CCBR
